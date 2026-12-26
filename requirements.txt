@@ -1,0 +1,15 @@
+streamlit>=1.40
+pandas
+numpy
+plotly
+scipy
+scikit-learn
+matplotlib
+seaborn
+squarify
+nbformat
+nbclient
+ipykernel
+reportlab
+pypdf
+python-docx
